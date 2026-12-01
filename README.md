@@ -2,7 +2,7 @@
 
 An academic PHP and MySQL web programming project for a fictional Sierra Leonean public service organization. The portal provides registration, secure sign in, member profiles, a personalized dashboard, events and workshops, learning resources, community conversations, administration, and safe sign out.
 
-## Organization concept
+## Organization details
 
 **Salone Mobility Authority (SMA)** is an invented identity for this assignment. Its goal is to make public transport services easier to access and understand across Sierra Leone. The green and gold identity takes inspiration from the national colours, and the custom SMA mark is stored locally in `assets/img/sma-mark.svg`.
 
